@@ -27,9 +27,9 @@ const PageHero = ({
       <p>
         <Text field={fields?.Intro} />
       </p>
-      {showCta ? (
+      {showCta && fields?.Cta ? (
         <p className="ll-page-hero-cta">
-          <Link field={fields?.Cta} />
+          <Link field={fields.Cta} />
         </p>
       ) : null}
     </div>
