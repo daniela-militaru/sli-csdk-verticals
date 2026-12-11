@@ -109,9 +109,9 @@ Home, self storage, and the store finder. Quote forms link to the stores page. S
 
 Homepage, the Fintech service page, and the Private Capital sector page. Other navigation labels stay as labels.
 
-`header`, `footer`, `hero-carousel`, `news-carousel`, `promo-band`, `team-intro`, `page-hero`, `content-columns`, `offering-accordion`, `link-cards`, `people-row`, `cta-band`
+`header`, `footer`, `hero-carousel`, `news-carousel`, `promo-band`, `team-intro`, `page-hero`, `content-columns`, `offering-accordion`, `link-cards`, `people-row`, `cta-band`, `cdp-profile`
 
-See [LINKLATERS.md](./LINKLATERS.md).
+`cdp-profile` is mounted on every page from the layout. It keeps a browser-local customer profile. See [LINKLATERS.md](./LINKLATERS.md).
 
 ## Where to read next
 

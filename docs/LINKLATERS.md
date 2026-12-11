@@ -19,3 +19,7 @@ Professional services site modeled on [linklaters.com](https://www.linklaters.co
 | `/sectors/private-capital` | Private Capital |
 
 Other navigation labels stay as labels until a page is requested. Quote and contact actions are visual. Do not create a page for every sector, service, lawyer, or insight.
+
+## CDP profile
+
+A floating customer profile is mounted from `src/Layout.tsx`. It follows the Ashurst and Access Storage profile and does not call a CDP tenant. The browser stores the guest, visits, page views, and referral in `localStorage` under `linklaters-cdp-*`. Fintech and Private Capital page views add topic and industry affinities. Open it with the button at the bottom right, or add `?cdp=1` to the URL.

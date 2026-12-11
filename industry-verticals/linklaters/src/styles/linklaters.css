@@ -419,6 +419,275 @@ body {
   font-size: 13px;
 }
 
+.ll-cdp__toggle {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 91;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--ll-magenta);
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(209, 0, 111, 0.28);
+}
+
+.ll-cdp__glyph {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.ll-cdp__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 88;
+  border: 0;
+  background: rgba(20, 20, 20, 0.4);
+  cursor: pointer;
+}
+
+.ll-cdp__drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  width: min(36rem, 100%);
+  height: 100%;
+  background: #f6f6f6;
+  color: var(--ll-ink);
+  font-size: 0.9rem;
+  box-shadow: -16px 0 40px rgba(0, 0, 0, 0.16);
+}
+
+.ll-cdp__drawer-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  background: #000;
+  color: #fff;
+}
+
+.ll-cdp__drawer-head p {
+  margin: 0;
+  color: var(--ll-magenta);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.ll-cdp__drawer-head h2 {
+  margin: 4px 0 0;
+  font-size: 20px;
+}
+
+.ll-cdp__stats {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ll-cdp__stats span,
+.ll-cdp__stats button {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+
+.ll-cdp__drawer-body {
+  flex: 1;
+  overflow: auto;
+  padding: 16px;
+}
+
+.ll-cdp__card,
+.ll-cdp__section-body {
+  margin-bottom: 12px;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid var(--ll-line);
+}
+
+.ll-cdp__card p,
+.ll-cdp__section-body > p {
+  margin: 0 0 8px;
+}
+
+.ll-cdp__card span,
+.ll-cdp__section-body > p > span {
+  margin-right: 8px;
+  color: var(--ll-muted);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.ll-cdp__section {
+  margin-bottom: 12px;
+  overflow: hidden;
+  background: #000;
+  color: #fff;
+}
+
+.ll-cdp__section > button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 12px 16px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ll-cdp__section > button span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ll-cdp__section-body {
+  margin: 0;
+  color: var(--ll-ink);
+  border-width: 1px 0 0;
+}
+
+.ll-cdp__hint,
+.ll-cdp__muted {
+  color: var(--ll-muted);
+  font-size: 12px;
+}
+
+.ll-cdp__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  text-align: left;
+}
+
+.ll-cdp__table th,
+.ll-cdp__table td {
+  padding: 6px 4px;
+  border-bottom: 1px solid var(--ll-line);
+  vertical-align: middle;
+}
+
+.ll-cdp__bar {
+  display: inline-block;
+  height: 6px;
+  margin-right: 6px;
+  background: var(--ll-magenta);
+}
+
+.ll-cdp__group {
+  margin: 12px 0 4px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.ll-cdp__score-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 4px 0;
+}
+
+.ll-cdp__events {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ll-cdp__events li {
+  margin-bottom: 8px;
+  padding: 12px;
+  border: 1px solid var(--ll-line);
+}
+
+.ll-cdp__events time {
+  display: block;
+  margin-top: 4px;
+  color: var(--ll-muted);
+  font-size: 12px;
+}
+
+.ll-cdp__events pre {
+  max-height: 10rem;
+  margin: 8px 0 0;
+  padding: 8px;
+  overflow: auto;
+  background: #f6f6f6;
+  font-size: 11px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.ll-cdp__events summary {
+  margin-top: 6px;
+  color: var(--ll-magenta);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.ll-cdp__section-body form {
+  display: grid;
+  gap: 8px;
+}
+
+.ll-cdp__section-body input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--ll-line);
+  padding: 8px 12px;
+  font: inherit;
+}
+
+.ll-cdp__section-body form button,
+.ll-cdp__ghost {
+  width: 100%;
+  margin-top: 8px;
+  border: 1px solid #000;
+  background: #fff;
+  padding: 8px 12px;
+  color: #000;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+}
+
+.ll-cdp__section-body form button {
+  border-color: var(--ll-magenta);
+  background: var(--ll-magenta);
+  color: #fff;
+}
+
+.ll-cdp__error {
+  margin: 0;
+  color: #9b2c2c;
+  font-size: 12px;
+}
+
 @media (max-width: 900px) {
   .ll-nav {
     display: none;

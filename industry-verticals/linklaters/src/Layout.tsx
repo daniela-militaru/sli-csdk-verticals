@@ -2,9 +2,15 @@
  * This Layout is needed for Starter Kit.
  */
 import { JSX } from 'react';
+import dynamic from 'next/dynamic';
 import Head from 'next/head';
 import { Placeholder, DesignLibrary, Page } from '@sitecore-content-sdk/nextjs';
 import SitecoreHead from 'src/SitecoreHead';
+
+const CDPProfile = dynamic(
+  () => import('src/components/cdp-profile/CDPProfile').then((mod) => mod.Default),
+  { ssr: false }
+);
 
 interface LayoutProps {
   page: Page;
@@ -43,6 +49,7 @@ const Layout = ({ page }: LayoutProps): JSX.Element => {
                 {route && <Placeholder name="headless-footer" rendering={route} />}
               </div>
             </footer>
+            <CDPProfile params={{}} />
           </>
         )}
       </div>
