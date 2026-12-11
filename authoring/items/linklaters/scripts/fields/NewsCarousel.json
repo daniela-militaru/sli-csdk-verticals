@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Eyebrow",
+    "title": "Eyebrow",
+    "type": "Single-Line Text",
+    "sort": 100
+  },
+  {
+    "name": "Intro",
+    "title": "Intro",
+    "type": "Multi-Line Text",
+    "sort": 200
+  },
+  {
+    "name": "Card1Title",
+    "title": "Card1Title",
+    "type": "Multi-Line Text",
+    "sort": 310
+  },
+  {
+    "name": "Card1Tags",
+    "title": "Card1Tags",
+    "type": "Single-Line Text",
+    "sort": 311
+  },
+  {
+    "name": "Card1Image",
+    "title": "Card1Image",
+    "type": "Image",
+    "sort": 312
+  },
+  {
+    "name": "Card2Title",
+    "title": "Card2Title",
+    "type": "Multi-Line Text",
+    "sort": 320
+  },
+  {
+    "name": "Card2Tags",
+    "title": "Card2Tags",
+    "type": "Single-Line Text",
+    "sort": 321
+  },
+  {
+    "name": "Card2Image",
+    "title": "Card2Image",
+    "type": "Image",
+    "sort": 322
+  },
+  {
+    "name": "Card3Title",
+    "title": "Card3Title",
+    "type": "Multi-Line Text",
+    "sort": 330
+  },
+  {
+    "name": "Card3Tags",
+    "title": "Card3Tags",
+    "type": "Single-Line Text",
+    "sort": 331
+  },
+  {
+    "name": "Card3Image",
+    "title": "Card3Image",
+    "type": "Image",
+    "sort": 332
+  },
+  {
+    "name": "Card4Title",
+    "title": "Card4Title",
+    "type": "Multi-Line Text",
+    "sort": 340
+  },
+  {
+    "name": "Card4Tags",
+    "title": "Card4Tags",
+    "type": "Single-Line Text",
+    "sort": 341
+  },
+  {
+    "name": "Card4Image",
+    "title": "Card4Image",
+    "type": "Image",
+    "sort": 342
+  },
+  {
+    "name": "Card5Title",
+    "title": "Card5Title",
+    "type": "Multi-Line Text",
+    "sort": 350
+  },
+  {
+    "name": "Card5Tags",
+    "title": "Card5Tags",
+    "type": "Single-Line Text",
+    "sort": 351
+  },
+  {
+    "name": "Card5Image",
+    "title": "Card5Image",
+    "type": "Image",
+    "sort": 352
+  },
+  {
+    "name": "Card6Title",
+    "title": "Card6Title",
+    "type": "Multi-Line Text",
+    "sort": 360
+  },
+  {
+    "name": "Card6Tags",
+    "title": "Card6Tags",
+    "type": "Single-Line Text",
+    "sort": 361
+  },
+  {
+    "name": "Card6Image",
+    "title": "Card6Image",
+    "type": "Image",
+    "sort": 362
+  }
+]

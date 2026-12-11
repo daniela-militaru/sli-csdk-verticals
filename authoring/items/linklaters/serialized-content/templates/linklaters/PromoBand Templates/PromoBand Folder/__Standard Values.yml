@@ -1,0 +1,23 @@
+---
+ID: "a075ce52-56fe-494b-ab2d-b7f158b5777c"
+Parent: "00d54b13-d1be-4294-987c-61cec492f682"
+Template: "00d54b13-d1be-4294-987c-61cec492f682"
+Path: "/sitecore/templates/Project/linklaters/PromoBand Templates/PromoBand Folder/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {279B2BD0-A344-4E78-84C0-E9F1A5619AF8}
+    {00D54B13-D1BE-4294-987C-61CEC492F682}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T120000Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

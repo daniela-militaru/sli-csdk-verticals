@@ -1,0 +1,17 @@
+---
+ID: "79e746ac-02e8-4221-9a7e-d8fd86100e41"
+Parent: "36f73c3a-4794-48c0-8b09-f4c4f244ee4c"
+Template: "36f73c3a-4794-48c0-8b09-f4c4f244ee4c"
+Path: "/sitecore/templates/Project/linklaters/PeopleRow Templates/PeopleRow/__Standard Values"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T120000Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

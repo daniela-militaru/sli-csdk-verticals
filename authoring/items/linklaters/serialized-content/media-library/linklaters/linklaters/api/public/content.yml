@@ -1,0 +1,9 @@
+﻿---
+ID: "ebb3a456-2aec-4afb-895d-20fb0513c617"
+Parent: "b4db5f4f-f505-4ada-80e3-119ff3039e81"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/linklaters/linklaters/api/public/content"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1

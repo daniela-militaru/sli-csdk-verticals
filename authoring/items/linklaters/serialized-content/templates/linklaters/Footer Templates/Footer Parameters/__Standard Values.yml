@@ -1,0 +1,17 @@
+---
+ID: "cc1f60fb-71f9-4896-9624-3a91b06eef1b"
+Parent: "d8a86e97-a686-4f71-b6ac-151830d7731b"
+Template: "d8a86e97-a686-4f71-b6ac-151830d7731b"
+Path: "/sitecore/templates/Project/linklaters/Footer Templates/Footer Parameters/__Standard Values"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T120000Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

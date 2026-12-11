@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Wordmark",
+    "title": "Wordmark",
+    "type": "Single-Line Text",
+    "sort": 100
+  },
+  {
+    "name": "FindALawyer",
+    "title": "FindALawyer",
+    "type": "Single-Line Text",
+    "sort": 200
+  },
+  {
+    "name": "Expertise",
+    "title": "Expertise",
+    "type": "Single-Line Text",
+    "sort": 300
+  },
+  {
+    "name": "Insights",
+    "title": "Insights",
+    "type": "Single-Line Text",
+    "sort": 400
+  },
+  {
+    "name": "OurFirm",
+    "title": "OurFirm",
+    "type": "Single-Line Text",
+    "sort": 500
+  },
+  {
+    "name": "Career",
+    "title": "Career",
+    "type": "Single-Line Text",
+    "sort": 600
+  },
+  {
+    "name": "SearchLabel",
+    "title": "SearchLabel",
+    "type": "Single-Line Text",
+    "sort": 650
+  },
+  {
+    "name": "FintechLink",
+    "title": "FintechLink",
+    "type": "General Link",
+    "sort": 700
+  },
+  {
+    "name": "PrivateCapitalLink",
+    "title": "PrivateCapitalLink",
+    "type": "General Link",
+    "sort": 800
+  }
+]

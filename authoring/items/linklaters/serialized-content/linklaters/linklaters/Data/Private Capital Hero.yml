@@ -1,0 +1,29 @@
+---
+ID: "77136264-729c-4886-8a84-6e515d9c54e1"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "8d9e89eb-0a82-441c-85bf-492135184361"
+Path: "/sitecore/content/linklaters/linklaters/Data/Private Capital Hero"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "5e242a21-2f7c-43ec-9eaf-b12c929d1f23"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "17797488-daac-4218-bf38-ad34c058d93e"
+      Hint: Title
+      Value: |
+        Private Capital
+    - ID: "e53e12a1-4f6c-441e-a6e1-27a68d486bef"
+      Hint: Intro
+      Value: |
+        One global team. Seamless delivery. Commercial advice from private capital lawyers across the full investment lifecycle, from fund formation to exit.
+    - ID: "5f55320a-1a39-4913-bf58-f85424cd1b5f"
+      Hint: Image
+      Value: |
+        <image mediaid="{81BC475A-A4BF-455F-945A-395107690969}" width="1600" height="900" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

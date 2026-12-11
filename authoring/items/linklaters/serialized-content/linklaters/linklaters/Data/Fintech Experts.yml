@@ -1,0 +1,93 @@
+---
+ID: "2c389b6d-15dc-4dd8-bc3b-2ed34daa3b64"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "36f73c3a-4794-48c0-8b09-f4c4f244ee4c"
+Path: "/sitecore/content/linklaters/linklaters/Data/Fintech Experts"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "8452de8d-fb75-418a-bc9d-80f22347b093"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "ccba8123-191b-4355-943f-7ad1b67ef120"
+      Hint: Title
+      Value: |
+        Experts
+    - ID: "e9e4156a-efd9-4089-b04d-9f5e0ca719ea"
+      Hint: Person1Name
+      Value: |
+        Harry Eddis
+    - ID: "15c20c11-500b-403c-b838-d1f7920271e2"
+      Hint: Person1Role
+      Value: |
+        Global Co-Head of Fintech, Financial Regulation Partner
+    - ID: "70805822-bb98-4888-b038-35d68cc0a883"
+      Hint: Person1Office
+      Value: |
+        London
+    - ID: "a2663fa6-187b-4f5a-984d-65bdc490ed1f"
+      Hint: Person2Name
+      Value: |
+        Fionnghuala Griggs
+    - ID: "93e7aed3-a82f-494c-afa3-d9c7673ffc1b"
+      Hint: Person2Role
+      Value: |
+        Global Co-Head of Fintech, Corporate Partner
+    - ID: "2681b87a-1f69-4fcc-8f5b-6f2f1d4ee143"
+      Hint: Person2Office
+      Value: |
+        London
+    - ID: "2c147caf-7bd6-47af-83a2-f902a71fcb59"
+      Hint: Person3Name
+      Value: |
+        Richard Hay
+    - ID: "2e28fe41-b116-4977-90e7-aed648a4c21a"
+      Hint: Person3Role
+      Value: |
+        Global Co-Head of Fintech, Financial Markets Infrastructure and Payments Partner
+    - ID: "925b32eb-b05c-4d84-b835-2e7d51b32fef"
+      Hint: Person3Office
+      Value: |
+        London
+    - ID: "0d29de84-7ae4-4a9b-83a7-c42df3711bad"
+      Hint: Person4Name
+      Value: |
+        Peiying Chua Heikes
+    - ID: "603d97d3-0951-40de-8d44-dceb9cead328"
+      Hint: Person4Role
+      Value: |
+        Asia Head of Fintech, Head of Singapore Financial Regulation
+    - ID: "af4835bb-c136-4f3c-a7ab-760df1c20a48"
+      Hint: Person4Office
+      Value: |
+        Singapore
+    - ID: "e4217ea1-8ce3-44e1-9996-764507136a39"
+      Hint: Person5Name
+      Value: |
+        Alex Roberts
+    - ID: "98b0d12c-bc79-4fdb-b7b9-5848bae252d5"
+      Hint: Person5Role
+      Value: |
+        China Technology and Fintech Sector Leader
+    - ID: "064ca295-785a-45b9-8735-141c73b05c58"
+      Hint: Person5Office
+      Value: |
+        Shanghai
+    - ID: "f74923be-01aa-4f51-8ad9-b96b963ae65e"
+      Hint: Person6Name
+      Value: |
+        Reem Alsayegh
+    - ID: "3375f4dd-a9df-4afe-9578-5ba3c7702c21"
+      Hint: Person6Role
+      Value: |
+        Banking Partner
+    - ID: "df1b4c78-91b7-4e1c-98a3-d5e07a130d21"
+      Hint: Person6Office
+      Value: |
+        Dubai
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

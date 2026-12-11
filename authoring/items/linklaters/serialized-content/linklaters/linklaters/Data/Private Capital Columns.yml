@@ -1,0 +1,41 @@
+---
+ID: "dfb855f2-f0f3-4f8b-acf8-e58dcc4e5d98"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "4f715d43-887f-45aa-a2c6-5d69f9bdc5f5"
+Path: "/sitecore/content/linklaters/linklaters/Data/Private Capital Columns"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "4aae01da-6c3b-44c6-b72e-7a85641d2b60"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "77321ba6-60a5-4bf6-ad93-cc8e1975f9a9"
+      Hint: Column1Title
+      Value: |
+        How we can help
+    - ID: "042886c0-d1a5-43de-b5b6-46e79c884776"
+      Hint: Column1Text
+      Value: |
+        More than 140 private capital partners and 500 lawyers across 20 offices provide commercial, practical advice across the investment cycle, whether you are raising capital, deploying it, protecting value or realising returns.
+    - ID: "69701b29-08b7-48fd-8351-27fbcbeb7fa7"
+      Hint: Column2Title
+      Value: |
+        Who we advise
+    - ID: "2326e5cb-74f6-462a-922d-df8ca0c88a6f"
+      Hint: Column2Text
+      Value: |
+        We advise sponsors, lenders and portfolio management teams across private equity, infrastructure, real estate and private credit. In the last 18 months we have advised on over 200 deals across Europe.
+    - ID: "ee41f881-60dd-4c53-b537-91dbb6fb8dc4"
+      Hint: Column3Title
+      Value: |
+        Our private capital legal services
+    - ID: "975672b0-f99f-4691-9066-8a516b48b49f"
+      Hint: Column3Text
+      Value: |
+        Global, multidisciplinary teams identify value drivers, anticipate regulatory and structuring challenges, and help you manage risk and move decisively.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

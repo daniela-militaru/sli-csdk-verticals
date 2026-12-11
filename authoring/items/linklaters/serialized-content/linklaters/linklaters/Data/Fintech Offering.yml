@@ -1,0 +1,85 @@
+---
+ID: "b8118f1e-5f01-4b42-b952-97f85a5b1905"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "dbeb7dff-433d-484c-bb59-0c10dc7c9aa7"
+Path: "/sitecore/content/linklaters/linklaters/Data/Fintech Offering"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "3b998122-1a57-4867-8085-6830543dee61"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0ed189af-0cf2-4163-9e84-b926847859de"
+      Hint: Title
+      Value: |
+        Explore our offering
+    - ID: "fdb7c029-4363-4b6b-962b-8feee6beb441"
+      Hint: Item1Title
+      Value: |
+        Innovation in financial market infrastructure and digital assets
+    - ID: "78ddf8b8-d9ab-4036-adf6-a311677544ff"
+      Hint: Item1Text
+      Value: |
+        We advise on the digitalisation of platforms, issuance, servicing and custody of digital assets, smart contracts, and the development of decentralised finance platforms.
+    - ID: "98796e3f-348b-4c1f-bea4-bf62c7e1f9a4"
+      Hint: Item2Title
+      Value: |
+        Payments infrastructure
+    - ID: "80581c26-eab6-4874-a6bb-84a9a48f16bb"
+      Hint: Item2Text
+      Value: |
+        Advice on the legal and regulatory aspects of payment systems, services and products.
+    - ID: "3dd105f6-b175-4d25-9d48-75c09290d875"
+      Hint: Item3Title
+      Value: |
+        Strategic investment and fintech M&A
+    - ID: "7c2dfb01-a266-4cec-a755-0eadeb9dedb0"
+      Hint: Item3Text
+      Value: |
+        We help clients realise opportunities in growth areas, consolidate their market position, or acquire technology and talent, including consortia and joint ventures.
+    - ID: "49d0483f-ab1d-4d5e-ad1f-5907adcd380c"
+      Hint: Item4Title
+      Value: |
+        Capital and finance raising
+    - ID: "165b8fb1-3b61-4ce0-aa41-b9b8f6d06cdd"
+      Hint: Item4Text
+      Value: |
+        From venture capital and IPOs to debt financing and fund structuring, we advise across the investment cycle.
+    - ID: "71147eef-7059-426a-b368-079ac700fc0c"
+      Hint: Item5Title
+      Value: |
+        Merger control and foreign direct investment
+    - ID: "416548e4-52e6-457e-a703-e04d5229393c"
+      Hint: Item5Text
+      Value: |
+        A single point of contact for merger control and foreign investment review, including deals that involve sensitive data or emerging technology.
+    - ID: "a8f11492-9e14-4195-9927-3315046771e5"
+      Hint: Item6Title
+      Value: |
+        Antitrust and foreign investment
+    - ID: "8f9076a5-3392-4fe1-b4fa-9e4d990e73e9"
+      Hint: Item6Text
+      Value: |
+        We help clients navigate scrutiny of digital markets, data use and consumer protection, and defend successful businesses.
+    - ID: "cba4dfed-31c5-40ca-af94-5c1cc1f8624d"
+      Hint: Item7Title
+      Value: |
+        Data, cyber and AI
+    - ID: "47cffec7-10d8-4f19-ba69-989e175d1a18"
+      Hint: Item7Text
+      Value: |
+        Advice on open banking, data governance, international transfers, operational resilience, cybersecurity, AI and cloud computing in financial services.
+    - ID: "99734f0e-0e1e-4ac1-8b01-3992950b0067"
+      Hint: Item8Title
+      Value: |
+        Employment and ESG
+    - ID: "b550435e-c17b-4452-8a7d-441dcc4d32d6"
+      Hint: Item8Text
+      Value: |
+        Strategic employment and ESG advice, including workplace culture, incentives, workforce restructuring, supply chain and climate compliance.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

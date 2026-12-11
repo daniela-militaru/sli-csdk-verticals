@@ -1,0 +1,33 @@
+---
+ID: "1fcecc46-8e12-4ee3-ab1c-ac65ecd8a0ba"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "279b2bd0-a344-4e78-84c0-e9f1a5619af8"
+Path: "/sitecore/content/linklaters/linklaters/Data/Home Promo"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "11e2747e-f068-4980-afdc-7daed0d199e8"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "3104f881-9df3-454c-9561-49a29cef758b"
+      Hint: Eyebrow
+      Value: |
+        Applied Intelligence
+    - ID: "715ed09a-5379-4df9-bbe9-01332cc260a3"
+      Hint: Title
+      Value: |
+        Applied Intelligence
+    - ID: "54757883-c16c-4c11-b424-433060bea503"
+      Hint: Text
+      Value: |
+        Our clients are building for an age shaped by AI, and we are building with them.
+    - ID: "b7eb5394-db10-4c49-8f30-14b01d09f7e9"
+      Hint: Cta
+      Value: |
+        Find out more
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

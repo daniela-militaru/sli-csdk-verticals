@@ -1,0 +1,85 @@
+---
+ID: "25489eb8-c19c-472d-a718-6e2cfa383bea"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "dbeb7dff-433d-484c-bb59-0c10dc7c9aa7"
+Path: "/sitecore/content/linklaters/linklaters/Data/Private Capital Offering"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "6297d8e5-49b3-4934-8d28-59a22951ca82"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0ed189af-0cf2-4163-9e84-b926847859de"
+      Hint: Title
+      Value: |
+        Explore our offering
+    - ID: "fdb7c029-4363-4b6b-962b-8feee6beb441"
+      Hint: Item1Title
+      Value: |
+        Fund structuring and fund formation
+    - ID: "78ddf8b8-d9ab-4036-adf6-a311677544ff"
+      Hint: Item1Text
+      Value: |
+        Advice for sponsors across private equity, private credit, infrastructure, real estate, venture capital and liquid funds, including closed-ended, evergreen and semi-liquid products.
+    - ID: "98796e3f-348b-4c1f-bea4-bf62c7e1f9a4"
+      Hint: Item2Title
+      Value: |
+        Fundraising and investor negotiations
+    - ID: "80581c26-eab6-4874-a6bb-84a9a48f16bb"
+      Hint: Item2Text
+      Value: |
+        Guidance for GPs on investor negotiations, side letters, MFN processes, AML, KYC and sanctions, and on distribution across jurisdictions.
+    - ID: "3dd105f6-b175-4d25-9d48-75c09290d875"
+      Hint: Item3Title
+      Value: |
+        Financing
+    - ID: "7c2dfb01-a266-4cec-a755-0eadeb9dedb0"
+      Hint: Item3Text
+      Value: |
+        Leveraged and acquisition financings, fund-level and NAV financings, margin lending, and structured capital solutions.
+    - ID: "49d0483f-ab1d-4d5e-ad1f-5907adcd380c"
+      Hint: Item4Title
+      Value: |
+        Capital deployment and entry points
+    - ID: "165b8fb1-3b61-4ce0-aa41-b9b8f6d06cdd"
+      Hint: Item4Text
+      Value: |
+        Structuring and executing investments, including deal structuring, due diligence, negotiation of terms and competitive processes.
+    - ID: "71147eef-7059-426a-b368-079ac700fc0c"
+      Hint: Item5Title
+      Value: |
+        Portfolio management
+    - ID: "416548e4-52e6-457e-a703-e04d5229393c"
+      Hint: Item5Text
+      Value: |
+        Advice to sponsor-owned portfolio companies, including management incentive plans, bolt-on M&A, and specialist regulatory and contentious advice.
+    - ID: "a8f11492-9e14-4195-9927-3315046771e5"
+      Hint: Item6Title
+      Value: |
+        Taxation and regulation
+    - ID: "8f9076a5-3392-4fe1-b4fa-9e4d990e73e9"
+      Hint: Item6Text
+      Value: |
+        Tax, corporate, regulatory, finance and competition advice on fund platforms, primary investments and exits.
+    - ID: "cba4dfed-31c5-40ca-af94-5c1cc1f8624d"
+      Hint: Item7Title
+      Value: |
+        Capital solutions and restructuring
+    - ID: "47cffec7-10d8-4f19-ba69-989e175d1a18"
+      Hint: Item7Text
+      Value: |
+        Structured capital solutions spanning private equity, restructuring, disputes, capital markets and debt finance.
+    - ID: "99734f0e-0e1e-4ac1-8b01-3992950b0067"
+      Hint: Item8Title
+      Value: |
+        Exits
+    - ID: "b550435e-c17b-4452-8a7d-441dcc4d32d6"
+      Hint: Item8Text
+      Value: |
+        Sell-side advice for auction processes, IPOs, dual-track exits, mergers and minority sales.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

@@ -1,0 +1,23 @@
+---
+ID: "30ebcf99-cbe4-4056-9f65-d1a1886e4dec"
+Parent: "8e6aa552-26ec-4f2d-8fcc-bc176b6f0443"
+Template: "8e6aa552-26ec-4f2d-8fcc-bc176b6f0443"
+Path: "/sitecore/templates/Project/linklaters/OfferingAccordion Templates/OfferingAccordion Folder/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {DBEB7DFF-433D-484C-BB59-0C10DC7C9AA7}
+    {8E6AA552-26EC-4F2D-8FCC-BC176B6F0443}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T120000Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

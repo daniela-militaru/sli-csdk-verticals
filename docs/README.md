@@ -1,6 +1,6 @@
 # Documentation
 
-Sitecore industry verticals: Next.js rendering hosts under `industry-verticals/`. Shared tenant content stays in `authoring/items/industry-verticals/`. Ashurst and Access Self Storage are isolated collections in `authoring/items/ashurst/` and `authoring/items/access-storage/`.
+Sitecore industry verticals: Next.js rendering hosts under `industry-verticals/`. Shared tenant content stays in `authoring/items/industry-verticals/`. Ashurst, Access Self Storage, and Linklaters are isolated collections in `authoring/items/ashurst/`, `authoring/items/access-storage/`, and `authoring/items/linklaters/`.
 
 The live host list is [.cursor/SITE-REGISTRY.md](../.cursor/SITE-REGISTRY.md). When a site is added, update that registry and this page together.
 
@@ -16,6 +16,7 @@ The live host list is [.cursor/SITE-REGISTRY.md](../.cursor/SITE-REGISTRY.md). W
 | Energy | `industry-verticals/energy` | Gridwell | `energy` |
 | Professional services | [`industry-verticals/ashurst`](./ASHURST.md) | Ashurst Perkins Coie | `ashurst` |
 | Self storage | [`industry-verticals/access-storage`](./ACCESS-STORAGE.md) | Access Self Storage | `access-storage` |
+| Professional services | [`industry-verticals/linklaters`](./LINKLATERS.md) | Linklaters | `linklaters` |
 
 Component lists: [COMPONENTS.md](./COMPONENTS.md).
 
@@ -35,7 +36,7 @@ npm install
 npm run dev
 ```
 
-Other hosts: `healthcare`, `luxury-retail`, `travel`, `energy`, `ashurst`, `access-storage`, `starter`. Open http://localhost:3000.
+Other hosts: `healthcare`, `luxury-retail`, `travel`, `energy`, `ashurst`, `access-storage`, `linklaters`, `starter`. Open http://localhost:3000.
 
 ## Create a site
 

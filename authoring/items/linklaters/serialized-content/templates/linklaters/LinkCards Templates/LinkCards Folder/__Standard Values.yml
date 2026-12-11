@@ -1,0 +1,23 @@
+---
+ID: "bf08f843-5122-4c3f-879a-0ec51de623a0"
+Parent: "b0d4fa0d-0bec-40bb-921a-a9e870f7142d"
+Template: "b0d4fa0d-0bec-40bb-921a-a9e870f7142d"
+Path: "/sitecore/templates/Project/linklaters/LinkCards Templates/LinkCards Folder/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {F3403981-6D2A-468C-9AFE-33280BECF787}
+    {B0D4FA0D-0BEC-40BB-921A-A9E870F7142D}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T120000Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

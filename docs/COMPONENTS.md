@@ -16,6 +16,7 @@ Paths are `industry-verticals/{folder}/src/components/{name}/`.
 | `energy` | Gridwell | `energy` |
 | `ashurst` | Ashurst Perkins Coie | `ashurst` |
 | `access-storage` | Access Self Storage | `access-storage` |
+| `linklaters` | Linklaters | `linklaters` |
 
 ## Shared
 
@@ -103,6 +104,14 @@ Home, self storage, and the store finder. Quote forms link to the stores page. S
 `header`, `footer`, `promo-bar`, `quote-hero`, `trust-bar`, `offer-band`, `how-it-works`, `content-split`, `use-case-grid`, `link-row`, `expandable-copy`, `faq-list`, `page-hero`, `rich-text`, `benefit-list`, `card-carousel`, `quote-cta`, `store-finder`, `store-hero`, `store-facts`, `unit-sizes`, `nearby-stores`, `cdp-profile`
 
 `cdp-profile` is mounted on every page from the layout. It keeps a browser-local customer profile. See [ACCESS-STORAGE.md](./ACCESS-STORAGE.md).
+
+## Professional services — Linklaters
+
+Homepage, the Fintech service page, and the Private Capital sector page. Other navigation labels stay as labels.
+
+`header`, `footer`, `hero-carousel`, `news-carousel`, `promo-band`, `team-intro`, `page-hero`, `content-columns`, `offering-accordion`, `link-cards`, `people-row`, `cta-band`
+
+See [LINKLATERS.md](./LINKLATERS.md).
 
 ## Where to read next
 

@@ -1,0 +1,101 @@
+---
+ID: "0beae941-69c6-449d-b201-6ac29281c992"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "c1a9488e-7b93-445c-9e9e-597a31dc2f0e"
+Path: "/sitecore/content/linklaters/linklaters/Data/Footer"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "57752b13-6be0-4a9d-b132-75af0408df9f"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "ef7b307f-a3d8-446e-978e-75e147792219"
+      Hint: Tagline
+      Value: |
+        Inspiring confidence and trust as the #1 global legal team in the world
+    - ID: "ec9e80e4-6a5d-4abc-8b84-60cf86c999ca"
+      Hint: QuickLinksTitle
+      Value: |
+        Quick Links
+    - ID: "2067bee1-1f59-43c7-9c06-3d6a74c9078b"
+      Hint: SocialTitle
+      Value: |
+        Social
+    - ID: "70eb1f44-e5f2-497c-b401-363c95e25a22"
+      Hint: LegalTitle
+      Value: |
+        Legal
+    - ID: "b5b2db27-e00b-4a86-b51b-b01cfae094fe"
+      Hint: AboutLabel
+      Value: |
+        About Us
+    - ID: "907c7cb4-ada5-483a-ab03-568c8e92a3de"
+      Hint: SectorsLabel
+      Value: |
+        Sectors
+    - ID: "ce37b231-2ae9-48bb-9421-c73224fff8ee"
+      Hint: InsightsLabel
+      Value: |
+        Insights
+    - ID: "45c8fe77-062a-44dc-8b68-3485886b1517"
+      Hint: ServicesLabel
+      Value: |
+        Services
+    - ID: "af7af6d9-934b-4246-8d83-08650b6d87a4"
+      Hint: ContactLabel
+      Value: |
+        Contact Us
+    - ID: "9f3a9140-9bb7-47b8-a916-17e84aa30141"
+      Hint: LinkedInLabel
+      Value: |
+        LinkedIn
+    - ID: "ffd19b43-03af-44c6-b0f3-80e8e8b1fe98"
+      Hint: XLabel
+      Value: |
+        X (Twitter)
+    - ID: "db267082-262a-461b-8614-49abdc0201b0"
+      Hint: WeChatLabel
+      Value: |
+        WeChat
+    - ID: "ef2633fa-c688-4fa0-85cf-3a27bbd76eeb"
+      Hint: YouTubeLabel
+      Value: |
+        YouTube
+    - ID: "d4b37333-ddd6-4ef5-bbfd-11bfc61a282a"
+      Hint: AccessibilityLabel
+      Value: |
+        Accessibility
+    - ID: "6f1fa7a5-91d5-4c6c-bdf1-fea5ccdbf9a3"
+      Hint: AttorneyLabel
+      Value: |
+        Attorney Advertising
+    - ID: "3cebdad9-0975-4921-be48-01516557a9cc"
+      Hint: NoticesLabel
+      Value: |
+        Legal Notices
+    - ID: "56f1b0b1-2312-475a-8893-d078a0af8a20"
+      Hint: SlaveryLabel
+      Value: |
+        Modern Slavery
+    - ID: "f3591a91-7f21-43db-8e73-daf7374fed86"
+      Hint: FraudLabel
+      Value: |
+        Fraud and Scams
+    - ID: "93ae90a7-eff4-4728-934e-69495dfb4bb9"
+      Hint: Copyright
+      Value: |
+        © Copyright Linklaters LLP
+    - ID: "49bf89a3-5c5a-47a4-a29f-e42919e8eda2"
+      Hint: Privacy
+      Value: |
+        Privacy Policy
+    - ID: "e953f200-2a55-40f0-aef2-669162d0d4cd"
+      Hint: BackToTop
+      Value: |
+        Back to top
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

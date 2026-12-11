@@ -1,0 +1,41 @@
+---
+ID: "5e18b7a0-2c64-4f91-b8d5-3a09c6e14f72"
+Parent: "9a44d1c2-3e70-4b58-8f16-0c5d9a22e7b3"
+Template: "61f45606-eb9b-40ae-aa9a-07c8671e6bed"
+Path: "/sitecore/content/linklaters/linklaters/Home/sectors/private-capital"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "7808e53c-73f5-4fdc-894b-d214c452b64c"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: |
+    <r xmlns:p="p" xmlns:s="s" p:p="1">
+          <d id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}" l="{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}">
+            <r uid="{1B19E8C8-A24A-4932-A0ED-5661FCD95E13}" p:before="*" s:ds="835ed83f-df61-4421-8be8-df65bd3aa7e6" s:id="{84463DFE-CB2E-46FB-9746-7ED9B5FF46FA}" s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1" s:ph="headless-header" />
+            <r uid="{0A9C643D-9E43-4B64-BB5C-6B860A0A73E8}" p:after="r[@uid='{1B19E8C8-A24A-4932-A0ED-5661FCD95E13}']" s:ds="77136264-729c-4886-8a84-6e515d9c54e1" s:id="{8E7C7D04-F4D2-467B-AD7A-84BF6A3FFE8C}" s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1" s:ph="headless-main" />
+            <r uid="{434F329E-D622-466B-9B19-CAFFA7010597}" p:after="r[@uid='{0A9C643D-9E43-4B64-BB5C-6B860A0A73E8}']" s:ds="dfb855f2-f0f3-4f8b-acf8-e58dcc4e5d98" s:id="{C08EDABE-D493-4C1D-8714-539AF7FBD5C6}" s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1" s:ph="headless-main" />
+            <r uid="{048E61A6-8952-408B-A4C2-A18AE9CD4687}" p:after="r[@uid='{434F329E-D622-466B-9B19-CAFFA7010597}']" s:ds="25489eb8-c19c-472d-a718-6e2cfa383bea" s:id="{F7067829-EF7F-4915-80E2-2402AC73B0D7}" s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1" s:ph="headless-main" />
+            <r uid="{1B355778-D603-4B20-B25C-06EA3BB639E3}" p:after="r[@uid='{048E61A6-8952-408B-A4C2-A18AE9CD4687}']" s:ds="fa731c2c-3235-4c06-afb4-b4c7213a5e62" s:id="{D80CFE24-85B1-4ED9-AE91-0D99A3C75608}" s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1" s:ph="headless-main" />
+            <r uid="{07A8ADE3-E6B8-40A0-9759-02D1C59096FF}" p:after="r[@uid='{1B355778-D603-4B20-B25C-06EA3BB639E3}']" s:ds="b063387a-034f-43f3-822d-d9ba81c0fedb" s:id="{801E59BF-E0C0-4F24-8923-CF702AA1092F}" s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1" s:ph="headless-main" />
+            <r uid="{4A2493FD-4F6D-4578-AC4F-13FF58685492}" p:after="r[@uid='{07A8ADE3-E6B8-40A0-9759-02D1C59096FF}']" s:ds="1fd4f23a-3cee-4988-8353-e8dbd2279489" s:id="{C2E03873-D8FF-4429-8F50-050E2C45C2FE}" s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1" s:ph="headless-main" />
+            <r uid="{E52F47B3-8E7D-4EC2-93AD-008CDDF51C71}" p:after="r[@uid='{4A2493FD-4F6D-4578-AC4F-13FF58685492}']" s:ds="72da2abd-41f4-436a-8214-b6574d0e66de" s:id="{801E59BF-E0C0-4F24-8923-CF702AA1092F}" s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1" s:ph="headless-main" />
+            <r uid="{342C7489-78B2-4AEC-AEC7-1413F544092B}" p:after="r[@uid='{E52F47B3-8E7D-4EC2-93AD-008CDDF51C71}']" s:ds="ab2bbcb9-6208-4d09-9959-03d03684cec4" s:id="{801E59BF-E0C0-4F24-8923-CF702AA1092F}" s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1" s:ph="headless-main" />
+            <r uid="{917439C4-D6D7-416E-A4C3-1A9E151B81E9}" p:after="r[@uid='{342C7489-78B2-4AEC-AEC7-1413F544092B}']" s:ds="2e2fa1db-2f61-437e-8d3f-1c07a549f162" s:id="{8795DF6E-A547-437D-89E4-AD98087D6974}" s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1" s:ph="headless-main" />
+            <r uid="{DED8F652-C79B-4F5A-88FE-03CAC18807D8}" p:after="r[@uid='{917439C4-D6D7-416E-A4C3-1A9E151B81E9}']" s:ds="0beae941-69c6-449d-b201-6ac29281c992" s:id="{65E3849F-0ED9-4F5B-B74E-31016663849E}" s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1" s:ph="headless-footer" />
+          </d>
+        </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "57657072-5ae9-4ec7-8f84-71767bae88b5"
+      Hint: Title
+      Value: "Private Capital"
+    - ID: "84bc313a-076a-495d-96eb-282a5fc108f6"
+      Hint: Title
+      Value: "Private Capital"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Private Capital"

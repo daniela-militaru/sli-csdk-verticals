@@ -1,0 +1,17 @@
+---
+ID: "98377854-4264-4250-8399-6cefdfda725c"
+Parent: "07cf8268-c74e-41b2-a8f3-715d1d8f4d3a"
+Template: "07cf8268-c74e-41b2-a8f3-715d1d8f4d3a"
+Path: "/sitecore/templates/Project/linklaters/TeamIntro Templates/TeamIntro/__Standard Values"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T120000Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

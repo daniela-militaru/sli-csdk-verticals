@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Title",
+    "title": "Title",
+    "type": "Single-Line Text",
+    "sort": 100
+  },
+  {
+    "name": "Card1Title",
+    "title": "Card1Title",
+    "type": "Single-Line Text",
+    "sort": 210
+  },
+  {
+    "name": "Card1Text",
+    "title": "Card1Text",
+    "type": "Multi-Line Text",
+    "sort": 211
+  },
+  {
+    "name": "Card2Title",
+    "title": "Card2Title",
+    "type": "Single-Line Text",
+    "sort": 220
+  },
+  {
+    "name": "Card2Text",
+    "title": "Card2Text",
+    "type": "Multi-Line Text",
+    "sort": 221
+  },
+  {
+    "name": "Card3Title",
+    "title": "Card3Title",
+    "type": "Single-Line Text",
+    "sort": 230
+  },
+  {
+    "name": "Card3Text",
+    "title": "Card3Text",
+    "type": "Multi-Line Text",
+    "sort": 231
+  },
+  {
+    "name": "Card4Title",
+    "title": "Card4Title",
+    "type": "Single-Line Text",
+    "sort": 240
+  },
+  {
+    "name": "Card4Text",
+    "title": "Card4Text",
+    "type": "Multi-Line Text",
+    "sort": 241
+  },
+  {
+    "name": "Card5Title",
+    "title": "Card5Title",
+    "type": "Single-Line Text",
+    "sort": 250
+  },
+  {
+    "name": "Card5Text",
+    "title": "Card5Text",
+    "type": "Multi-Line Text",
+    "sort": 251
+  },
+  {
+    "name": "Card6Title",
+    "title": "Card6Title",
+    "type": "Single-Line Text",
+    "sort": 260
+  },
+  {
+    "name": "Card6Text",
+    "title": "Card6Text",
+    "type": "Multi-Line Text",
+    "sort": 261
+  }
+]

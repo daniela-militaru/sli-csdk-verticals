@@ -1,0 +1,23 @@
+---
+ID: "9c9045bf-3a1d-40df-a858-2e10e70da68b"
+Parent: "e344ea83-36e6-45d3-ac18-28e28ff51db6"
+Template: "e344ea83-36e6-45d3-ac18-28e28ff51db6"
+Path: "/sitecore/templates/Project/linklaters/Footer Templates/Footer Folder/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {C1A9488E-7B93-445C-9E9E-597A31DC2F0E}
+    {E344EA83-36E6-45D3-AC18-28E28FF51DB6}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T120000Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

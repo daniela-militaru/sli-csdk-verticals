@@ -1,0 +1,85 @@
+---
+ID: "a1ab1c43-4d96-42e3-b10c-27412f8f2fed"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "8ed6750a-398c-4593-a017-ed504786046d"
+Path: "/sitecore/content/linklaters/linklaters/Data/Home News"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "6e5ed86f-12b9-427d-a7f4-05234a0ac04c"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "7cdf9dd0-7a3a-4dee-9543-f914e51da6dd"
+      Hint: Eyebrow
+      Value: |
+        Client impact
+    - ID: "f78f52e9-0de1-4d19-97c3-38d1febcd8bc"
+      Hint: Intro
+      Value: |
+        Advising the world’s leading corporates, banks and private capital clients on their most complex legal matters.
+    - ID: "e0ae980c-a2e4-410f-a950-f8b73f3f0616"
+      Hint: Card1Title
+      Value: |
+        Linklaters hires leading competition lawyer Jenine Hulsmann from Weil
+    - ID: "a43a88c8-bb31-4213-b5cb-c0d33c0cd551"
+      Hint: Card1Tags
+      Value: |
+        Antitrust & Foreign Investment Group
+    - ID: "f20148e8-ebc4-4f21-9a13-9021d05d4190"
+      Hint: Card1Image
+      Value: |
+        <image mediaid="{780AF7F5-8972-46EC-B75D-93C4C86D72C5}" width="1600" height="900" />
+    - ID: "8a770c06-7f64-4f61-a11a-cd651b822dae"
+      Hint: Card2Title
+      Value: |
+        Linklaters advises Schneider on US$10bn bond offering
+    - ID: "24456e16-d98e-479e-b56c-3b09050fe03e"
+      Hint: Card2Tags
+      Value: |
+        Energy Tech · Capital Markets
+    - ID: "1931e87a-14c1-4d3f-9f42-ad2c04372b0b"
+      Hint: Card2Image
+      Value: |
+        <image mediaid="{B7E2FD89-B5B9-4C73-B0C3-0A00F9C3275D}" width="1600" height="900" />
+    - ID: "33974f6f-5681-4326-8338-e3d0d552a6ea"
+      Hint: Card3Title
+      Value: |
+        Linklaters appoints Inhong Kim to global energy practice in Seoul
+    - ID: "501f26df-b949-47a7-95f6-746b5a5917f5"
+      Hint: Card3Tags
+      Value: |
+        Energy & Infrastructure
+    - ID: "f5820f74-c911-4271-a5f6-ab3021fe4ca5"
+      Hint: Card3Image
+      Value: |
+        <image mediaid="{0A606DAB-B0B3-41BD-A133-0801CDA25940}" width="1600" height="900" />
+    - ID: "ef30c9d1-113e-4a2b-b5af-85b95f0b7919"
+      Hint: Card4Title
+      Value: |
+        Linklaters leads Chambers UK 2027 rankings
+    - ID: "33f28c1b-59ff-4ece-83d6-465019031feb"
+      Hint: Card4Tags
+      Value: |
+        Capital Markets · Private Equity
+    - ID: "9c9f26e9-8135-43f3-b6f8-51ed5be4d761"
+      Hint: Card4Image
+      Value: |
+        <image mediaid="{81E0C7BD-7E3C-4EBC-B180-ABAB5790D96C}" width="1600" height="900" />
+    - ID: "4242de44-adf0-40b6-bd86-e6a6ec5f503e"
+      Hint: Card5Title
+      Value: |
+        Linklaters advises on Theramex sale to Cinven
+    - ID: "2ebb2515-e12c-45dd-b41c-20635e1ddc62"
+      Hint: Card5Tags
+      Value: |
+        Healthcare and Life Sciences · Private Equity
+    - ID: "5bdb5701-f131-431c-9c09-62dbce196bf6"
+      Hint: Card5Image
+      Value: |
+        <image mediaid="{5946BF87-5655-4DE2-9D16-F0A6AEF27394}" width="1600" height="900" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

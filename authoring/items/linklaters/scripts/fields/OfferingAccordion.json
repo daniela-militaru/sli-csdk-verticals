@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Title",
+    "title": "Title",
+    "type": "Single-Line Text",
+    "sort": 100
+  },
+  {
+    "name": "Item1Title",
+    "title": "Item1Title",
+    "type": "Single-Line Text",
+    "sort": 210
+  },
+  {
+    "name": "Item1Text",
+    "title": "Item1Text",
+    "type": "Multi-Line Text",
+    "sort": 211
+  },
+  {
+    "name": "Item2Title",
+    "title": "Item2Title",
+    "type": "Single-Line Text",
+    "sort": 220
+  },
+  {
+    "name": "Item2Text",
+    "title": "Item2Text",
+    "type": "Multi-Line Text",
+    "sort": 221
+  },
+  {
+    "name": "Item3Title",
+    "title": "Item3Title",
+    "type": "Single-Line Text",
+    "sort": 230
+  },
+  {
+    "name": "Item3Text",
+    "title": "Item3Text",
+    "type": "Multi-Line Text",
+    "sort": 231
+  },
+  {
+    "name": "Item4Title",
+    "title": "Item4Title",
+    "type": "Single-Line Text",
+    "sort": 240
+  },
+  {
+    "name": "Item4Text",
+    "title": "Item4Text",
+    "type": "Multi-Line Text",
+    "sort": 241
+  },
+  {
+    "name": "Item5Title",
+    "title": "Item5Title",
+    "type": "Single-Line Text",
+    "sort": 250
+  },
+  {
+    "name": "Item5Text",
+    "title": "Item5Text",
+    "type": "Multi-Line Text",
+    "sort": 251
+  },
+  {
+    "name": "Item6Title",
+    "title": "Item6Title",
+    "type": "Single-Line Text",
+    "sort": 260
+  },
+  {
+    "name": "Item6Text",
+    "title": "Item6Text",
+    "type": "Multi-Line Text",
+    "sort": 261
+  },
+  {
+    "name": "Item7Title",
+    "title": "Item7Title",
+    "type": "Single-Line Text",
+    "sort": 270
+  },
+  {
+    "name": "Item7Text",
+    "title": "Item7Text",
+    "type": "Multi-Line Text",
+    "sort": 271
+  },
+  {
+    "name": "Item8Title",
+    "title": "Item8Title",
+    "type": "Single-Line Text",
+    "sort": 280
+  },
+  {
+    "name": "Item8Text",
+    "title": "Item8Text",
+    "type": "Multi-Line Text",
+    "sort": 281
+  }
+]

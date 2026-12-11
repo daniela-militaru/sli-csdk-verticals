@@ -1,0 +1,33 @@
+---
+ID: "f9bf2746-1512-4671-8e88-69205a8daf65"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "07cf8268-c74e-41b2-a8f3-715d1d8f4d3a"
+Path: "/sitecore/content/linklaters/linklaters/Data/Home Team"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "1bb47aca-a742-49ea-863a-9881de8ba730"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "d64c4a9c-314b-4c75-99db-cb8401a6abcc"
+      Hint: Eyebrow
+      Value: |
+        Our global team
+    - ID: "f76111a3-4492-4985-9ef3-b5a7b377327f"
+      Hint: Title
+      Value: |
+        Our global team
+    - ID: "5f00904a-8cf9-477c-8ca0-bde92bdf98ed"
+      Hint: Text
+      Value: |
+        Working as one team across borders and practices to bring the whole firm to our clients.
+    - ID: "7e92629c-8916-4e35-9318-0a1ac6eda1bb"
+      Hint: Cta
+      Value: |
+        Explore our locations
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

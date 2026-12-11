@@ -1,0 +1,62 @@
+﻿[
+    {
+        "Path":  "authoring\\items\\linklaters\\serialized-content\\media-library\\linklaters\\linklaters\\api\\public\\content\\619867aed0cf48c98a38c34665669ad6.yml",
+        "Url":  "https://contenthub.linklaters.com/api/public/content/619867aed0cf48c98a38c34665669ad6?v=bd82fae0",
+        "Skipped":  false,
+        "MediaId":  "e3312606-9218-42e4-8712-456fb0eb5eab"
+    },
+    {
+        "Path":  "C:\\Projects\\XMC\\Arhurst SAI\\sli-csdk-verticals\\authoring\\items\\linklaters\\serialized-content\\media-library\\linklaters\\linklaters\\api\\public\\content\\33e005e35751456d96eccc07cae421be.yml",
+        "Url":  "https://contenthub.linklaters.com/api/public/content/33e005e35751456d96eccc07cae421be?v=eeb8cfde",
+        "Skipped":  false,
+        "MediaId":  "49b81059-e00c-45f2-bd72-5ff165dd8fc3"
+    },
+    {
+        "Path":  "C:\\Projects\\XMC\\Arhurst SAI\\sli-csdk-verticals\\authoring\\items\\linklaters\\serialized-content\\media-library\\linklaters\\linklaters\\api\\public\\content\\ae6cf575b88e48ac818e123e3d5cdb7e.yml",
+        "Url":  "https://contenthub.linklaters.com/api/public/content/ae6cf575b88e48ac818e123e3d5cdb7e?v=e5aaf2da",
+        "Skipped":  false,
+        "MediaId":  "e0c6d566-7957-441c-8a9a-eda8cd20e5a8"
+    },
+    {
+        "Path":  "C:\\Projects\\XMC\\Arhurst SAI\\sli-csdk-verticals\\authoring\\items\\linklaters\\serialized-content\\media-library\\linklaters\\linklaters\\api\\public\\content\\0177e1b2d761499e9ce4e3d66a609612.yml",
+        "Url":  "https://contenthub.linklaters.com/api/public/content/0177e1b2d761499e9ce4e3d66a609612?v=6cf58b43",
+        "Skipped":  false,
+        "MediaId":  "780af7f5-8972-46ec-b75d-93c4c86d72c5"
+    },
+    {
+        "Path":  "C:\\Projects\\XMC\\Arhurst SAI\\sli-csdk-verticals\\authoring\\items\\linklaters\\serialized-content\\media-library\\linklaters\\linklaters\\api\\public\\content\\30ffb1abcf9148488e41730e503f1c88.yml",
+        "Url":  "https://contenthub.linklaters.com/api/public/content/30ffb1abcf9148488e41730e503f1c88?v=006f79eb",
+        "Skipped":  false,
+        "MediaId":  "b7e2fd89-b5b9-4c73-b0c3-0a00f9c3275d"
+    },
+    {
+        "Path":  "C:\\Projects\\XMC\\Arhurst SAI\\sli-csdk-verticals\\authoring\\items\\linklaters\\serialized-content\\media-library\\linklaters\\linklaters\\api\\public\\content\\eb334ae9472749108341b921c6e20d69.yml",
+        "Url":  "https://contenthub.linklaters.com/api/public/content/eb334ae9472749108341b921c6e20d69?v=b7382a76",
+        "Skipped":  false,
+        "MediaId":  "0a606dab-b0b3-41bd-a133-0801cda25940"
+    },
+    {
+        "Path":  "C:\\Projects\\XMC\\Arhurst SAI\\sli-csdk-verticals\\authoring\\items\\linklaters\\serialized-content\\media-library\\linklaters\\linklaters\\api\\public\\content\\8c03974437a9493fac766212707c783f.yml",
+        "Url":  "https://contenthub.linklaters.com/api/public/content/8c03974437a9493fac766212707c783f?v=e009ec7c",
+        "Skipped":  false,
+        "MediaId":  "81e0c7bd-7e3c-4ebc-b180-abab5790d96c"
+    },
+    {
+        "Path":  "C:\\Projects\\XMC\\Arhurst SAI\\sli-csdk-verticals\\authoring\\items\\linklaters\\serialized-content\\media-library\\linklaters\\linklaters\\api\\public\\content\\c78c8a491694426684247853dece5c8a.yml",
+        "Url":  "https://contenthub.linklaters.com/api/public/content/c78c8a491694426684247853dece5c8a?v=91587a8b",
+        "Skipped":  false,
+        "MediaId":  "5946bf87-5655-4de2-9d16-f0a6aef27394"
+    },
+    {
+        "Path":  "C:\\Projects\\XMC\\Arhurst SAI\\sli-csdk-verticals\\authoring\\items\\linklaters\\serialized-content\\media-library\\linklaters\\linklaters\\api\\public\\content\\5e2a9bf73b4f4cca88ec5e24caf148c0.yml",
+        "Url":  "https://contenthub.linklaters.com/api/public/content/5e2a9bf73b4f4cca88ec5e24caf148c0?v=39f5aad5",
+        "Skipped":  false,
+        "MediaId":  "13b8083e-0548-46eb-b5a8-eed957ce605e"
+    },
+    {
+        "Path":  "C:\\Projects\\XMC\\Arhurst SAI\\sli-csdk-verticals\\authoring\\items\\linklaters\\serialized-content\\media-library\\linklaters\\linklaters\\api\\public\\content\\451e8d0fabad41c7a2c7d7fbd1650c23.yml",
+        "Url":  "https://contenthub.linklaters.com/api/public/content/451e8d0fabad41c7a2c7d7fbd1650c23?v=20bdc63f",
+        "Skipped":  false,
+        "MediaId":  "81bc475a-a4bf-455f-945a-395107690969"
+    }
+]

@@ -1,0 +1,116 @@
+[
+  {
+    "name": "Title",
+    "title": "Title",
+    "type": "Single-Line Text",
+    "sort": 100
+  },
+  {
+    "name": "Person1Name",
+    "title": "Person1Name",
+    "type": "Single-Line Text",
+    "sort": 210
+  },
+  {
+    "name": "Person1Role",
+    "title": "Person1Role",
+    "type": "Single-Line Text",
+    "sort": 211
+  },
+  {
+    "name": "Person1Office",
+    "title": "Person1Office",
+    "type": "Single-Line Text",
+    "sort": 212
+  },
+  {
+    "name": "Person2Name",
+    "title": "Person2Name",
+    "type": "Single-Line Text",
+    "sort": 220
+  },
+  {
+    "name": "Person2Role",
+    "title": "Person2Role",
+    "type": "Single-Line Text",
+    "sort": 221
+  },
+  {
+    "name": "Person2Office",
+    "title": "Person2Office",
+    "type": "Single-Line Text",
+    "sort": 222
+  },
+  {
+    "name": "Person3Name",
+    "title": "Person3Name",
+    "type": "Single-Line Text",
+    "sort": 230
+  },
+  {
+    "name": "Person3Role",
+    "title": "Person3Role",
+    "type": "Single-Line Text",
+    "sort": 231
+  },
+  {
+    "name": "Person3Office",
+    "title": "Person3Office",
+    "type": "Single-Line Text",
+    "sort": 232
+  },
+  {
+    "name": "Person4Name",
+    "title": "Person4Name",
+    "type": "Single-Line Text",
+    "sort": 240
+  },
+  {
+    "name": "Person4Role",
+    "title": "Person4Role",
+    "type": "Single-Line Text",
+    "sort": 241
+  },
+  {
+    "name": "Person4Office",
+    "title": "Person4Office",
+    "type": "Single-Line Text",
+    "sort": 242
+  },
+  {
+    "name": "Person5Name",
+    "title": "Person5Name",
+    "type": "Single-Line Text",
+    "sort": 250
+  },
+  {
+    "name": "Person5Role",
+    "title": "Person5Role",
+    "type": "Single-Line Text",
+    "sort": 251
+  },
+  {
+    "name": "Person5Office",
+    "title": "Person5Office",
+    "type": "Single-Line Text",
+    "sort": 252
+  },
+  {
+    "name": "Person6Name",
+    "title": "Person6Name",
+    "type": "Single-Line Text",
+    "sort": 260
+  },
+  {
+    "name": "Person6Role",
+    "title": "Person6Role",
+    "type": "Single-Line Text",
+    "sort": 261
+  },
+  {
+    "name": "Person6Office",
+    "title": "Person6Office",
+    "type": "Single-Line Text",
+    "sort": 262
+  }
+]

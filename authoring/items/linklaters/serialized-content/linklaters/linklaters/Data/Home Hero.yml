@@ -1,0 +1,53 @@
+---
+ID: "cfe6b7e4-af47-480e-aa40-5322755ba379"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "b0c0c7d9-1e66-4dc6-a2c7-220f16c37af5"
+Path: "/sitecore/content/linklaters/linklaters/Data/Home Hero"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "3674a8e1-5a75-4fc4-8f68-7743168470ed"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "13a523c1-726f-44cc-b86e-6d78a1d5c849"
+      Hint: Slide1Title
+      Value: |
+        The Tech Agenda 2027: What every business needs to know
+    - ID: "0b265db9-6c37-4bd0-a74a-0269bc4d2a84"
+      Hint: Slide1Image
+      Value: |
+        <image mediaid="{E3312606-9218-42E4-8712-456FB0EB5EAB}" width="1600" height="900" />
+    - ID: "7cdd4987-1c8a-48e2-96b0-d0c8e5699f04"
+      Hint: Slide1Cta
+      Value: |
+        Learn More
+    - ID: "62759e4d-45b5-4e8c-b90c-87dd867a6a61"
+      Hint: Slide2Title
+      Value: |
+        Discover private capital expertise across the investment lifecycle
+    - ID: "face4ba7-f429-4d2e-9e68-4f9b103187d3"
+      Hint: Slide2Image
+      Value: |
+        <image mediaid="{49B81059-E00C-45F2-BD72-5FF165DD8FC3}" width="1600" height="900" />
+    - ID: "5a17cdf4-554d-424b-ab5d-2f2acad16e27"
+      Hint: Slide2Cta
+      Value: |
+        Learn More
+    - ID: "da0c310a-41c0-42d3-a0ff-4075f6fabbb1"
+      Hint: Slide3Title
+      Value: |
+        How we're using AI to deliver legal services differently
+    - ID: "5ae8e5f8-909d-41b8-a4fd-100433ba815d"
+      Hint: Slide3Image
+      Value: |
+        <image mediaid="{E0C6D566-7957-441C-8A9A-EDA8CD20E5A8}" width="1600" height="900" />
+    - ID: "7439057d-3a68-4f9a-989c-b4ae32d75578"
+      Hint: Slide3Cta
+      Value: |
+        Learn More
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

@@ -1,0 +1,23 @@
+---
+ID: "c7d281e7-5c1d-4b7d-9109-54840fa62451"
+Parent: "a3e538fa-6303-4643-a017-3f3f5acf8915"
+Template: "a3e538fa-6303-4643-a017-3f3f5acf8915"
+Path: "/sitecore/templates/Project/linklaters/TeamIntro Templates/TeamIntro Folder/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {07CF8268-C74E-41B2-A8F3-715D1D8F4D3A}
+    {A3E538FA-6303-4643-A017-3F3F5ACF8915}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T120000Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

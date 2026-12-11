@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Column1Title",
+    "title": "Column1Title",
+    "type": "Single-Line Text",
+    "sort": 100
+  },
+  {
+    "name": "Column1Text",
+    "title": "Column1Text",
+    "type": "Multi-Line Text",
+    "sort": 110
+  },
+  {
+    "name": "Column2Title",
+    "title": "Column2Title",
+    "type": "Single-Line Text",
+    "sort": 200
+  },
+  {
+    "name": "Column2Text",
+    "title": "Column2Text",
+    "type": "Multi-Line Text",
+    "sort": 210
+  },
+  {
+    "name": "Column3Title",
+    "title": "Column3Title",
+    "type": "Single-Line Text",
+    "sort": 300
+  },
+  {
+    "name": "Column3Text",
+    "title": "Column3Text",
+    "type": "Multi-Line Text",
+    "sort": 310
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Tagline",
+    "title": "Tagline",
+    "type": "Multi-Line Text",
+    "sort": 100
+  },
+  {
+    "name": "QuickLinksTitle",
+    "title": "QuickLinksTitle",
+    "type": "Single-Line Text",
+    "sort": 200
+  },
+  {
+    "name": "SocialTitle",
+    "title": "SocialTitle",
+    "type": "Single-Line Text",
+    "sort": 300
+  },
+  {
+    "name": "LegalTitle",
+    "title": "LegalTitle",
+    "type": "Single-Line Text",
+    "sort": 400
+  },
+  {
+    "name": "AboutLabel",
+    "title": "AboutLabel",
+    "type": "Single-Line Text",
+    "sort": 500
+  },
+  {
+    "name": "SectorsLabel",
+    "title": "SectorsLabel",
+    "type": "Single-Line Text",
+    "sort": 600
+  },
+  {
+    "name": "InsightsLabel",
+    "title": "InsightsLabel",
+    "type": "Single-Line Text",
+    "sort": 700
+  },
+  {
+    "name": "ServicesLabel",
+    "title": "ServicesLabel",
+    "type": "Single-Line Text",
+    "sort": 800
+  },
+  {
+    "name": "ContactLabel",
+    "title": "ContactLabel",
+    "type": "Single-Line Text",
+    "sort": 900
+  },
+  {
+    "name": "LinkedInLabel",
+    "title": "LinkedInLabel",
+    "type": "Single-Line Text",
+    "sort": 1000
+  },
+  {
+    "name": "XLabel",
+    "title": "XLabel",
+    "type": "Single-Line Text",
+    "sort": 1100
+  },
+  {
+    "name": "WeChatLabel",
+    "title": "WeChatLabel",
+    "type": "Single-Line Text",
+    "sort": 1200
+  },
+  {
+    "name": "YouTubeLabel",
+    "title": "YouTubeLabel",
+    "type": "Single-Line Text",
+    "sort": 1300
+  },
+  {
+    "name": "AccessibilityLabel",
+    "title": "AccessibilityLabel",
+    "type": "Single-Line Text",
+    "sort": 1400
+  },
+  {
+    "name": "AttorneyLabel",
+    "title": "AttorneyLabel",
+    "type": "Single-Line Text",
+    "sort": 1500
+  },
+  {
+    "name": "NoticesLabel",
+    "title": "NoticesLabel",
+    "type": "Single-Line Text",
+    "sort": 1600
+  },
+  {
+    "name": "SlaveryLabel",
+    "title": "SlaveryLabel",
+    "type": "Single-Line Text",
+    "sort": 1700
+  },
+  {
+    "name": "FraudLabel",
+    "title": "FraudLabel",
+    "type": "Single-Line Text",
+    "sort": 1800
+  },
+  {
+    "name": "Copyright",
+    "title": "Copyright",
+    "type": "Single-Line Text",
+    "sort": 1900
+  },
+  {
+    "name": "Privacy",
+    "title": "Privacy",
+    "type": "Single-Line Text",
+    "sort": 2000
+  },
+  {
+    "name": "BackToTop",
+    "title": "BackToTop",
+    "type": "Single-Line Text",
+    "sort": 2100
+  }
+]

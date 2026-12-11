@@ -1,0 +1,23 @@
+---
+ID: "8192bc1a-e7fd-440f-87bf-6b403758a4fb"
+Parent: "cce6b660-100d-4466-9f58-4a9bc3637bf9"
+Template: "cce6b660-100d-4466-9f58-4a9bc3637bf9"
+Path: "/sitecore/templates/Project/linklaters/PageHero Templates/PageHero Folder/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {8D9E89EB-0A82-441C-85BF-492135184361}
+    {CCE6B660-100D-4466-9F58-4A9BC3637BF9}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T120000Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

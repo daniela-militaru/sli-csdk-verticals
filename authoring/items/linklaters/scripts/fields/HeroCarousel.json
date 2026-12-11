@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Slide1Title",
+    "title": "Slide1Title",
+    "type": "Multi-Line Text",
+    "sort": 100
+  },
+  {
+    "name": "Slide1Image",
+    "title": "Slide1Image",
+    "type": "Image",
+    "sort": 110
+  },
+  {
+    "name": "Slide1Cta",
+    "title": "Slide1Cta",
+    "type": "Single-Line Text",
+    "sort": 120
+  },
+  {
+    "name": "Slide2Title",
+    "title": "Slide2Title",
+    "type": "Multi-Line Text",
+    "sort": 200
+  },
+  {
+    "name": "Slide2Image",
+    "title": "Slide2Image",
+    "type": "Image",
+    "sort": 210
+  },
+  {
+    "name": "Slide2Cta",
+    "title": "Slide2Cta",
+    "type": "Single-Line Text",
+    "sort": 220
+  },
+  {
+    "name": "Slide3Title",
+    "title": "Slide3Title",
+    "type": "Multi-Line Text",
+    "sort": 300
+  },
+  {
+    "name": "Slide3Image",
+    "title": "Slide3Image",
+    "type": "Image",
+    "sort": 310
+  },
+  {
+    "name": "Slide3Cta",
+    "title": "Slide3Cta",
+    "type": "Single-Line Text",
+    "sort": 320
+  }
+]

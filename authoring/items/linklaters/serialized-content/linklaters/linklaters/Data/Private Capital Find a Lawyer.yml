@@ -1,0 +1,25 @@
+---
+ID: "2e2fa1db-2f61-437e-8d3f-1c07a549f162"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "7df11202-5373-4909-ac34-b810a61dccb4"
+Path: "/sitecore/content/linklaters/linklaters/Data/Private Capital Find a Lawyer"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "d2f4fe2e-220f-4f63-ba38-7aedbe5ccefc"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "4fa60ffa-91e8-4aa3-b769-5ee2ffe0a7b1"
+      Hint: Title
+      Value: |
+        Find a Lawyer
+    - ID: "62d232eb-c3ca-4569-8589-644b4136f41a"
+      Hint: Text
+      Value: |
+        Explore our full team of lawyers to find the right specialist.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

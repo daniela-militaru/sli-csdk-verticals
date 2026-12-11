@@ -1,0 +1,25 @@
+---
+ID: "49ca57c0-f56e-4e26-9e1f-09a7f10b92d4"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "7df11202-5373-4909-ac34-b810a61dccb4"
+Path: "/sitecore/content/linklaters/linklaters/Data/Fintech Find a Lawyer"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "eadbbf1a-e697-4cd6-a80d-003867c25706"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "4fa60ffa-91e8-4aa3-b769-5ee2ffe0a7b1"
+      Hint: Title
+      Value: |
+        Find a Lawyer
+    - ID: "62d232eb-c3ca-4569-8589-644b4136f41a"
+      Hint: Text
+      Value: |
+        Explore our full team of lawyers to find the right specialist.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

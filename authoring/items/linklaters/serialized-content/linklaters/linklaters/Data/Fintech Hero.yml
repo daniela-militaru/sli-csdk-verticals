@@ -1,0 +1,29 @@
+---
+ID: "5e377a6e-214c-44a7-9190-4ffc1f3f86bf"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "8d9e89eb-0a82-441c-85bf-492135184361"
+Path: "/sitecore/content/linklaters/linklaters/Data/Fintech Hero"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "879dd618-94e6-418e-98cd-6c0a64d07bd2"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "17797488-daac-4218-bf38-ad34c058d93e"
+      Hint: Title
+      Value: |
+        Fintech
+    - ID: "e53e12a1-4f6c-441e-a6e1-27a68d486bef"
+      Hint: Intro
+      Value: |
+        Our global fintech team is widely acknowledged for its market leadership and innovation.
+    - ID: "5f55320a-1a39-4913-bf58-f85424cd1b5f"
+      Hint: Image
+      Value: |
+        <image mediaid="{13B8083E-0548-46EB-B5A8-EED957CE605E}" width="1600" height="900" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

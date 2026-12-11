@@ -1,0 +1,17 @@
+---
+ID: "345003ec-ef8a-4fb0-a25b-daca94ddf1ab"
+Parent: "40d898a4-a013-4255-99dd-d94850370a00"
+Template: "40d898a4-a013-4255-99dd-d94850370a00"
+Path: "/sitecore/templates/Project/linklaters/Header Templates/Header/__Standard Values"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T120000Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

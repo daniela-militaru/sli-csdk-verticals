@@ -1,0 +1,32 @@
+---
+ID: "9a44d1c2-3e70-4b58-8f16-0c5d9a22e7b3"
+Parent: "5f14e80e-f434-42f8-be19-cb85120fffe9"
+Template: "61f45606-eb9b-40ae-aa9a-07c8671e6bed"
+Path: "/sitecore/content/linklaters/linklaters/Home/sectors"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "d6dd5449-056f-4b7b-b23d-64b403f068c1"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: |
+    <r xmlns:p="p" xmlns:s="s" p:p="1">
+          <d id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}" l="{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}">
+            <r uid="{0830AFAB-0BA8-4213-835A-B6C7BC93378B}" p:before="*" s:ds="835ed83f-df61-4421-8be8-df65bd3aa7e6" s:id="{84463DFE-CB2E-46FB-9746-7ED9B5FF46FA}" s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1" s:ph="headless-header" />
+            <r uid="{0544292A-8C23-4017-944A-F0F8A3CA33B2}" p:after="r[@uid='{0830AFAB-0BA8-4213-835A-B6C7BC93378B}']" s:ds="0beae941-69c6-449d-b201-6ac29281c992" s:id="{65E3849F-0ED9-4F5B-B74E-31016663849E}" s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1" s:ph="headless-footer" />
+          </d>
+        </r>
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "57657072-5ae9-4ec7-8f84-71767bae88b5"
+      Hint: Title
+      Value: "Sectors"
+    - ID: "84bc313a-076a-495d-96eb-282a5fc108f6"
+      Hint: Title
+      Value: "Sectors"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Sectors"

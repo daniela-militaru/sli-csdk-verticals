@@ -1,0 +1,23 @@
+---
+ID: "9804b18d-6cfc-4467-a2c0-c3343167d627"
+Parent: "30475572-fecd-4d22-97a1-48aa5391735c"
+Template: "30475572-fecd-4d22-97a1-48aa5391735c"
+Path: "/sitecore/templates/Project/linklaters/HeroCarousel Templates/HeroCarousel Folder/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {B0C0C7D9-1E66-4DC6-A2C7-220F16C37AF5}
+    {30475572-FECD-4D22-97A1-48AA5391735C}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T120000Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

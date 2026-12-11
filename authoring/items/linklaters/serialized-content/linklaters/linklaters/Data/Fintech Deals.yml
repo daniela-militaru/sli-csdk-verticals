@@ -1,0 +1,65 @@
+---
+ID: "c7e982b1-0bf6-4cc7-9f17-a07b4695852e"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "8ed6750a-398c-4593-a017-ed504786046d"
+Path: "/sitecore/content/linklaters/linklaters/Data/Fintech Deals"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "d5569a98-36db-4e64-9b3f-e3363c5d79b1"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "7cdf9dd0-7a3a-4dee-9543-f914e51da6dd"
+      Hint: Eyebrow
+      Value: |
+        Market leading expertise
+    - ID: "f78f52e9-0de1-4d19-97c3-38d1febcd8bc"
+      Hint: Intro
+      Value: |
+        Fintech
+    - ID: "e0ae980c-a2e4-410f-a950-f8b73f3f0616"
+      Hint: Card1Title
+      Value: |
+        Linklaters advises on the first of a kind ESG-focused tokenised repackaging notes
+    - ID: "a43a88c8-bb31-4213-b5cb-c0d33c0cd551"
+      Hint: Card1Tags
+      Value: |
+        Deals
+    - ID: "8a770c06-7f64-4f61-a11a-cd651b822dae"
+      Hint: Card2Title
+      Value: |
+        Linklaters advises on Ant Digital Technologies’ cross-border tokenised financing transaction
+    - ID: "24456e16-d98e-479e-b56c-3b09050fe03e"
+      Hint: Card2Tags
+      Value: |
+        Deals
+    - ID: "33974f6f-5681-4326-8338-e3d0d552a6ea"
+      Hint: Card3Title
+      Value: |
+        Linklaters advises Revolut on securing its UK banking licence
+    - ID: "501f26df-b949-47a7-95f6-746b5a5917f5"
+      Hint: Card3Tags
+      Value: |
+        Deals
+    - ID: "ef30c9d1-113e-4a2b-b5af-85b95f0b7919"
+      Hint: Card4Title
+      Value: |
+        Linklaters advises banks on Shawbrook's landmark London IPO
+    - ID: "33f28c1b-59ff-4ece-83d6-465019031feb"
+      Hint: Card4Tags
+      Value: |
+        Deals
+    - ID: "4242de44-adf0-40b6-bd86-e6a6ec5f503e"
+      Hint: Card5Title
+      Value: |
+        Linklaters advise Wise plc on the UK’s first direct listing
+    - ID: "2ebb2515-e12c-45dd-b41c-20635e1ddc62"
+      Hint: Card5Tags
+      Value: |
+        Deals
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

@@ -2,7 +2,7 @@
 
 Source of truth for sites in **this** clone. When a site is created, cloned, or renamed, update this file in the same change as the host and authoring. Procedure: [skills/new-site-inventory/SKILL.md](./skills/new-site-inventory/SKILL.md).
 
-Last verified: 2026-10-21 against `industry-verticals/*/package.json` and `xmcloud.build.json`.
+Last verified: 2026-12-10 against `industry-verticals/*/package.json` and `xmcloud.build.json`.
 
 New hosts go under `industry-verticals/{folder}/`. Shared tenant content stays under `authoring/items/industry-verticals/` unless the site is an isolated collection.
 
@@ -18,6 +18,7 @@ New hosts go under `industry-verticals/{folder}/`. Shared tenant content stays u
 | `energy` | Gridwell | `energy` | `gridwell` | `Project.Energy-Content`, `Project.Energy-Media` |
 | `ashurst` | Ashurst Perkins Coie | `ashurst` | `ashurst` | `ashurst-scs` |
 | `access-storage` | Access Self Storage | `access-storage` | `access-storage` | `access-storage-scs` |
+| `linklaters` | Linklaters | `linklaters` | `linklaters` | `linklaters-scs` |
 
 `deployItems.modules`: `Project.IndustryVerticals`, `Foundation.BasePage`.
 
@@ -31,7 +32,7 @@ Brand-specific skills (ASOS, Brother, Pinsent, Capco, Openhand, Aspire) are fold
 | Healthcare / people | [industry-healthcare](./skills/industry-healthcare/SKILL.md) | `healthcare` |
 | Travel | [industry-travel](./skills/industry-travel/SKILL.md) | `travel` |
 | Energy | [industry-energy](./skills/industry-energy/SKILL.md) | `energy` |
-| Professional services | [industry-healthcare](./skills/industry-healthcare/SKILL.md) | `ashurst` |
+| Professional services | [industry-healthcare](./skills/industry-healthcare/SKILL.md) | `ashurst`, `linklaters` |
 | Self storage | [industry-storage](./skills/industry-storage/SKILL.md) | `access-storage` |
 
 ## Same-change updates

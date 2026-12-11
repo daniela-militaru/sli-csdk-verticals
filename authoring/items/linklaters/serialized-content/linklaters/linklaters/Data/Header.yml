@@ -1,0 +1,53 @@
+---
+ID: "835ed83f-df61-4421-8be8-df65bd3aa7e6"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "40d898a4-a013-4255-99dd-d94850370a00"
+Path: "/sitecore/content/linklaters/linklaters/Data/Header"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "073ab7db-78b5-4ba3-a143-b7b698d3bf6a"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "251e48f3-3b6a-49d6-be34-6c88230fcee4"
+      Hint: Wordmark
+      Value: |
+        Linklaters
+    - ID: "486efb5c-7e72-4ef2-866e-20bc198b9563"
+      Hint: FindALawyer
+      Value: |
+        Find a Lawyer
+    - ID: "d729da1b-921a-432d-b6ec-2ae48bfaf6f6"
+      Hint: Expertise
+      Value: |
+        Expertise
+    - ID: "430725c8-a645-48cb-870d-ec6f8450ee93"
+      Hint: Insights
+      Value: |
+        Insights
+    - ID: "27f0316f-d179-44f1-af8b-398b94d3f58c"
+      Hint: OurFirm
+      Value: |
+        Our Firm
+    - ID: "e668b852-3958-4ca8-b24a-6f3f363d18ee"
+      Hint: Career
+      Value: |
+        Your Career
+    - ID: "65fbb7bc-5868-46dd-8600-15120a4d9417"
+      Hint: SearchLabel
+      Value: |
+        Search
+    - ID: "8b53121d-9406-4fdd-8014-e7e1e0548e1e"
+      Hint: FintechLink
+      Value: |
+        <link text="Fintech" anchor="" linktype="internal" class="" title="" target="" querystring="" id="{2D6F8A14-9C50-4E7B-A1D3-7B04E2F66C18}" />
+    - ID: "66856904-0758-4275-90da-6491d62fbb31"
+      Hint: PrivateCapitalLink
+      Value: |
+        <link text="Private Capital" anchor="" linktype="internal" class="" title="" target="" querystring="" id="{5E18B7A0-2C64-4F91-B8D5-3A09C6E14F72}" />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

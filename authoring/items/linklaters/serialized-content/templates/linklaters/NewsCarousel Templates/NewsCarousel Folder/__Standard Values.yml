@@ -1,0 +1,23 @@
+---
+ID: "a4f6e715-5885-48bb-92f7-d9c7cf357e48"
+Parent: "9d871d56-d189-4054-89ce-92043fe2ce15"
+Template: "9d871d56-d189-4054-89ce-92043fe2ce15"
+Path: "/sitecore/templates/Project/linklaters/NewsCarousel Templates/NewsCarousel Folder/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {8ED6750A-398C-4593-A017-ED504786046D}
+    {9D871D56-D189-4054-89CE-92043FE2CE15}
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T120000Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

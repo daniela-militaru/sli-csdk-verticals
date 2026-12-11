@@ -1,0 +1,45 @@
+---
+ID: "8a271ced-c513-4947-9b8c-005339d5573d"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "f3403981-6d2a-468c-9afe-33280becf787"
+Path: "/sitecore/content/linklaters/linklaters/Data/Fintech Thought Leadership"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "68a6f95f-11b6-43e0-86de-5a72bda940c6"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "fdff5f0c-bb16-4f75-8d27-7e7b51ef3e17"
+      Hint: Title
+      Value: |
+        Thought leadership
+    - ID: "96786077-a9f4-44ae-9eff-b412d0a3bb5b"
+      Hint: Card1Title
+      Value: |
+        Financial Regulation Legal Outlook 2026
+    - ID: "9b145d8a-522c-482c-b32c-aba74a23b95b"
+      Hint: Card1Text
+      Value: |
+        Key regulatory developments in financial services, including regulation keeping pace with technology.
+    - ID: "fb8b4d15-f119-4383-9026-06f1067aa849"
+      Hint: Card2Title
+      Value: |
+        AI in Financial Services 4.0
+    - ID: "a2d3e615-d8de-4c4c-b5a7-c2d87def10eb"
+      Hint: Card2Text
+      Value: |
+        Research with IBM on how AI-first institutions are already outperforming peers.
+    - ID: "cdc39fd4-3a9a-4ac6-8b5d-6ea4f28bdf3e"
+      Hint: Card3Title
+      Value: |
+        Financial Regulation Insights
+    - ID: "416cb486-2115-4269-b0aa-c7b221f4ba2f"
+      Hint: Card3Text
+      Value: |
+        Regular updates on fintech matters from the financial regulation blog.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

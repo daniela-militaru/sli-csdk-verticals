@@ -1,0 +1,41 @@
+---
+ID: "2261ed53-699b-4afe-87cb-9c001490977d"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "4f715d43-887f-45aa-a2c6-5d69f9bdc5f5"
+Path: "/sitecore/content/linklaters/linklaters/Data/Fintech Columns"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "c6bf0bf3-d315-4fe1-9d87-38582aeffc94"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "77321ba6-60a5-4bf6-ad93-cc8e1975f9a9"
+      Hint: Column1Title
+      Value: |
+        At the cutting edge of innovation
+    - ID: "042886c0-d1a5-43de-b5b6-46e79c884776"
+      Hint: Column1Text
+      Value: |
+        We support our clients as they seek opportunities in new technologies, innovative systems and products, while navigating the associated risks. Our multidisciplinary teams advise on structuring, transactions and legal risks, with experience dating back to some of the earliest blockchain and DLT implementations.
+    - ID: "69701b29-08b7-48fd-8351-27fbcbeb7fa7"
+      Hint: Column2Title
+      Value: |
+        Our market knowledge
+    - ID: "2326e5cb-74f6-462a-922d-df8ca0c88a6f"
+      Hint: Column2Text
+      Value: |
+        Acting for established players and new entrants, we deliver advice that reflects our clients’ commercial ambitions and the realities of the market. Our practitioners take a coordinated, cross-practice and cross-jurisdictional approach.
+    - ID: "ee41f881-60dd-4c53-b537-91dbb6fb8dc4"
+      Hint: Column3Title
+      Value: |
+        Finger on the regulatory pulse
+    - ID: "975672b0-f99f-4691-9066-8a516b48b49f"
+      Hint: Column3Text
+      Value: |
+        Our engagement with regulators, policymakers and industry bodies helps us anticipate legal and regulatory change. Across financial regulation, technology, data and disputes, we help clients manage risk and navigate compliance.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

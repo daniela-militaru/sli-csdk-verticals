@@ -1,0 +1,81 @@
+---
+ID: "fa731c2c-3235-4c06-afb4-b4c7213a5e62"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "36f73c3a-4794-48c0-8b09-f4c4f244ee4c"
+Path: "/sitecore/content/linklaters/linklaters/Data/Private Capital Co-Heads"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "29b5e6db-c53a-4738-ac47-5ab7d4d8d04f"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "ccba8123-191b-4355-943f-7ad1b67ef120"
+      Hint: Title
+      Value: |
+        Key contacts
+    - ID: "e9e4156a-efd9-4089-b04d-9f5e0ca719ea"
+      Hint: Person1Name
+      Value: |
+        Alex Woodward
+    - ID: "15c20c11-500b-403c-b838-d1f7920271e2"
+      Hint: Person1Role
+      Value: |
+        Co-Head Private Capital, PE M&A Partner
+    - ID: "70805822-bb98-4888-b038-35d68cc0a883"
+      Hint: Person1Office
+      Value: |
+        London
+    - ID: "a2663fa6-187b-4f5a-984d-65bdc490ed1f"
+      Hint: Person2Name
+      Value: |
+        Ben Rodham
+    - ID: "93e7aed3-a82f-494c-afa3-d9c7673ffc1b"
+      Hint: Person2Role
+      Value: |
+        Co-Head Private Capital, PE M&A Partner
+    - ID: "2681b87a-1f69-4fcc-8f5b-6f2f1d4ee143"
+      Hint: Person2Office
+      Value: |
+        London
+    - ID: "2c147caf-7bd6-47af-83a2-f902a71fcb59"
+      Hint: Person3Name
+      Value: |
+        Betty Yap
+    - ID: "2e28fe41-b116-4977-90e7-aed648a4c21a"
+      Hint: Person3Role
+      Value: |
+        Co-Head Private Capital, PE M&A Partner
+    - ID: "925b32eb-b05c-4d84-b835-2e7d51b32fef"
+      Hint: Person3Office
+      Value: |
+        Hong Kong SAR
+    - ID: "0d29de84-7ae4-4a9b-83a7-c42df3711bad"
+      Hint: Person4Name
+      Value: |
+        Michael Honan
+    - ID: "603d97d3-0951-40de-8d44-dceb9cead328"
+      Hint: Person4Role
+      Value: |
+        Co-Head Private Capital, Infrastructure M&A Partner
+    - ID: "af4835bb-c136-4f3c-a7ab-760df1c20a48"
+      Hint: Person4Office
+      Value: |
+        London
+    - ID: "e4217ea1-8ce3-44e1-9996-764507136a39"
+      Hint: Person5Name
+      Value: |
+        Oliver Sceales
+    - ID: "98b0d12c-bc79-4fdb-b7b9-5848bae252d5"
+      Hint: Person5Role
+      Value: |
+        Co-Head Private Capital, Head of Leveraged Finance Partner
+    - ID: "064ca295-785a-45b9-8735-141c73b05c58"
+      Hint: Person5Office
+      Value: |
+        London
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

@@ -1,0 +1,32 @@
+---
+ID: "6f2c1a80-9d44-4b17-8e55-3c0a7d19b2e6"
+Parent: "17c075dd-abf8-4fec-9872-2a1b92f82538"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: "/sitecore/content/linklaters/linklaters/Presentation/Available Renderings/Linklaters"
+SharedFields:
+- ID: "715ae6c0-71c8-4744-ab4f-65362d20ad65"
+  Hint: Renderings
+  Value: |
+    {84463DFE-CB2E-46FB-9746-7ED9B5FF46FA}
+    {65E3849F-0ED9-4F5B-B74E-31016663849E}
+    {34DD5926-B817-45D7-B23D-5D6C08EDFF73}
+    {C2E03873-D8FF-4429-8F50-050E2C45C2FE}
+    {65FEE66C-2D85-4863-9037-98F823B98FEB}
+    {9562DE82-D4FB-437E-BB59-3DE05676BC48}
+    {8E7C7D04-F4D2-467B-AD7A-84BF6A3FFE8C}
+    {C08EDABE-D493-4C1D-8714-539AF7FBD5C6}
+    {F7067829-EF7F-4915-80E2-2402AC73B0D7}
+    {801E59BF-E0C0-4F24-8923-CF702AA1092F}
+    {D80CFE24-85B1-4ED9-AE91-0D99A3C75608}
+    {8795DF6E-A547-437D-89E4-AD98087D6974}
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "67586484-fe7d-46f9-b735-9b3a3d7bcb34"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z

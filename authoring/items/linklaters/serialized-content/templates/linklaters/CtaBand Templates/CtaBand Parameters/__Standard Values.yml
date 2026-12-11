@@ -1,0 +1,17 @@
+---
+ID: "b107c4ec-558e-4919-add1-eb5e0b77de1e"
+Parent: "669e1fa1-a9ff-4924-be3b-47d2d19cf77d"
+Template: "669e1fa1-a9ff-4924-be3b-47d2d19cf77d"
+Path: "/sitecore/templates/Project/linklaters/CtaBand Templates/CtaBand Parameters/__Standard Values"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260101T120000Z
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\Admin

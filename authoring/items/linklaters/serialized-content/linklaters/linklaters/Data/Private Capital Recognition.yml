@@ -1,0 +1,69 @@
+---
+ID: "b063387a-034f-43f3-822d-d9ba81c0fedb"
+Parent: "1e3db7af-ddd3-45b6-97dc-04c4a137d371"
+Template: "f3403981-6d2a-468c-9afe-33280becf787"
+Path: "/sitecore/content/linklaters/linklaters/Data/Private Capital Recognition"
+SharedFields:
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "66b407d9-b9d4-4336-a62f-aa509484c07b"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "fdff5f0c-bb16-4f75-8d27-7e7b51ef3e17"
+      Hint: Title
+      Value: |
+        External recognition
+    - ID: "96786077-a9f4-44ae-9eff-b412d0a3bb5b"
+      Hint: Card1Title
+      Value: |
+        Band 1 — Private Equity
+    - ID: "9b145d8a-522c-482c-b32c-aba74a23b95b"
+      Hint: Card1Text
+      Value: |
+        Chambers UK, Europe and Global
+    - ID: "fb8b4d15-f119-4383-9026-06f1067aa849"
+      Hint: Card2Title
+      Value: |
+        No. 1 Completed M&A deals in UK, APAC and Asia
+    - ID: "a2d3e615-d8de-4c4c-b5a7-c2d87def10eb"
+      Hint: Card2Text
+      Value: |
+        LSEG
+    - ID: "cdc39fd4-3a9a-4ac6-8b5d-6ea4f28bdf3e"
+      Hint: Card3Title
+      Value: |
+        No. 1 for Sponsor backed M&A in Europe
+    - ID: "416cb486-2115-4269-b0aa-c7b221f4ba2f"
+      Hint: Card3Text
+      Value: |
+        H1 2026 MergerMarket
+    - ID: "537bbff5-4652-4717-996f-e05fcec2dc29"
+      Hint: Card4Title
+      Value: |
+        Law Firm of the Year, Fund Formation — EMEA
+    - ID: "3dd2ec99-fa50-4eb2-a6e7-6180f1eff497"
+      Hint: Card4Text
+      Value: |
+        Private Equity International Awards 2025
+    - ID: "7ff0dd48-1605-4227-a6f9-125f84656660"
+      Hint: Card5Title
+      Value: |
+        European Law Firm of the Year
+    - ID: "5dc71f5e-d191-40b4-a41d-1377d50e0dfb"
+      Hint: Card5Text
+      Value: |
+        IJ Global Awards 2026
+    - ID: "94001d00-a43d-46a0-a7ca-443e0223f397"
+      Hint: Card6Title
+      Value: |
+        Deal of the Year, Restructuring
+    - ID: "b8c0b12a-efbd-43f2-b27b-dc1f40ef50fd"
+      Hint: Card6Text
+      Value: |
+        IFLR Europe Awards 2026
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T170000Z
