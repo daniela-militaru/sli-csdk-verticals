@@ -1,14 +1,21 @@
 import { JSX } from 'react';
-import { Image, ImageField, Text, TextField } from '@sitecore-content-sdk/nextjs';
+import { Image, ImageField, Link, LinkField, Text, TextField } from '@sitecore-content-sdk/nextjs';
 import { ComponentProps } from 'lib/component-props';
 
 type Fields = {
   Title?: TextField;
   Intro?: TextField;
   Image?: ImageField;
+  Cta?: LinkField;
 };
 
-const PageHero = ({ fields, params }: ComponentProps & { fields?: Fields }): JSX.Element => (
+type PageHeroProps = ComponentProps & { fields?: Fields };
+
+const PageHero = ({
+  fields,
+  params,
+  showCta,
+}: PageHeroProps & { showCta?: boolean }): JSX.Element => (
   <section className="ll-page-hero" key={params?.RenderingIdentifier}>
     {fields?.Image?.value?.src ? (
       <Image field={fields.Image} className="ll-page-hero-image" />
@@ -20,9 +27,17 @@ const PageHero = ({ fields, params }: ComponentProps & { fields?: Fields }): JSX
       <p>
         <Text field={fields?.Intro} />
       </p>
+      {showCta ? (
+        <p className="ll-page-hero-cta">
+          <Link field={fields?.Cta} />
+        </p>
+      ) : null}
     </div>
   </section>
 );
 
-export const Default = PageHero;
-export default PageHero;
+export const Default = (props: PageHeroProps): JSX.Element => <PageHero {...props} />;
+
+export const WithCta = (props: PageHeroProps): JSX.Element => <PageHero {...props} showCta />;
+
+export default Default;

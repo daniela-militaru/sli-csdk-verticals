@@ -16,5 +16,11 @@
     "title": "Image",
     "type": "Image",
     "sort": 300
+  },
+  {
+    "name": "Cta",
+    "title": "Cta",
+    "type": "General Link",
+    "sort": 400
   }
 ]

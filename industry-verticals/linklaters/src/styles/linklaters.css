@@ -283,6 +283,21 @@ body {
   font-size: 16px;
 }
 
+.ll-page-hero p.ll-page-hero-cta {
+  margin-top: 24px;
+}
+
+.ll-page-hero-cta a {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #fff;
+  color: var(--ll-magenta);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+
 .ll-columns .ll-wrap,
 .ll-links ul,
 .ll-people ul {
